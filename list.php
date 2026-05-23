@@ -1,0 +1,23 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>TO-DO LIST</title>
+</head>
+<body>
+    <h1>TO-DO LIST</h1>
+    <div id="list"></div><br>
+        <div>
+            <form action="listPost">
+                <label for="mail">Titre : </label> <br>
+                <input type="text" name="titre" maxlength="50" > <br><br>
+
+                <button>Ajouter une nouvelle tâche</button>
+            </form>
+        </div>
+    
+</body>
+</html>
