@@ -1,29 +1,32 @@
 body{
     background-color: rgb(187, 217, 244);
     color: rgb(12, 1, 23);
-    size: 1.5em;
+    size: 2rem;
 
 }
 div{
-    background-color: rgb(165, 84, 149);
+    background-color: rgb(246, 138, 224);
     color: black;
     padding: 30px;
     width: 800px;
     justify-self: center;
+    border-radius: 20px;
 }
 #list{
     min-height: 200px;
 }
 input{
     background-color: rgb(187, 217, 244);
+    border-radius: 5px;
     width: 40%;
 }
 button{
-    background-color: rgb(142, 79, 201);
+    background-color: rgb(212, 167, 254);
     width: 25%;
+    border-radius: 10px;
+    box-shadow: rigth, 10px, rgb(239, 255, 14);
+    text-decoration-color: rgb(239, 255, 14);
 }
-h1{
-    text-align: center;
-
-    
+h1,h2{
+    text-align: center;    
 }
