@@ -20,7 +20,7 @@ input{
     border-radius: 5px;
     width: 40%;
 }
-button{
+.button{
     background-color: rgb(212, 167, 254);
     width: 25%;
     border-radius: 10px;
@@ -30,3 +30,7 @@ button{
 h1,h2{
     text-align: center;    
 }
+#theme{
+    align-content: left;
+}
+
